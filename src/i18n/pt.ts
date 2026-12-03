@@ -118,8 +118,48 @@ export const pt: Content = {
       year: 2026,
       context: "Interno · TRF1",
       description:
-        "Criei as suítes de testes e a análise no SonarQube de mais de **20** robôs, com mais de **800** testes, entre eles registrar voto, pagamento de perícias, busca de termos, preparar RPV, triagem com Gemini, leitura de PDF, baixa de peças e download de processos.",
+        "Criei as suítes de testes e a análise no SonarQube de mais de **20** robôs, com mais de **2.300** testes, entre eles registrar voto, pagamento de perícias, busca de termos, preparar RPV, triagem com Gemini, leitura de PDF, baixa de peças e download de processos.",
       stack: ["pytest", "SonarQube", "GitLab CI"],
+    },
+    {
+      group: "trabalho",
+      name: "Juntada de AR",
+      kind: "RPA",
+      year: 2026,
+      context: "Interno · TRF1",
+      description:
+        "Criei o robô que lê os ARs de citação devolvidos nas execuções fiscais da SJBA e classifica cada processo em citação positiva, negativa ou com resultados diferentes entre executados, já encaminhando o próximo passo. Tem modo de conferência que mostra o que faria sem alterar o PJe. Suíte com **260** testes.",
+      stack: ["Python", "Selenium", "pytest"],
+    },
+    {
+      group: "trabalho",
+      name: "Citado por edital",
+      kind: "RPA",
+      year: 2026,
+      context: "Interno · TRF1",
+      description:
+        "Criei o robô que confere, nos autos, a sequência de cinco movimentações que fecha a citação por edital e só então intima a exequente. Se a sequência quebra, o relatório aponta onde; se a leitura falha, o processo vai para revisão manual. Suíte com **257** testes.",
+      stack: ["Python", "Selenium", "pytest"],
+    },
+    {
+      group: "trabalho",
+      name: "Triagem previdenciária",
+      kind: "RPA",
+      year: 2026,
+      context: "Interno · TRF1",
+      description:
+        "Criei o robô que faz a triagem inicial dos processos previdenciários de um juizado federal: identifica o assunto principal, aplica a etiqueta correspondente e junta a certidão de checklist para os servidores assinarem. Suíte com **249** testes.",
+      stack: ["Python", "Selenium", "pytest"],
+    },
+    {
+      group: "trabalho",
+      name: "Planilha de pagamento de perícias",
+      kind: "RPA",
+      year: 2026,
+      context: "Interno · TRF1",
+      description:
+        "Criei o robô que lê os laudos periciais incluídos no PJe e monta a planilha de pagamento dos peritos no modelo do setor responsável, marcando cada processo lido. Só lê: não aprova perícia nem movimenta processo. Suíte com **200** testes.",
+      stack: ["Python", "Selenium", "openpyxl", "pytest"],
     },
     {
       group: "trabalho",

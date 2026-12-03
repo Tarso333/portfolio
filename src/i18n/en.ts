@@ -118,8 +118,48 @@ export const en: Content = {
       year: 2026,
       context: "Internal · TRF1",
       description:
-        "I created the test suites and SonarQube analysis for more than **20** bots, with over **800** tests, covering vote registration, expert payments, term search, small-claim payment orders, Gemini triage, PDF parsing, document retrieval and case file downloads.",
+        "I created the test suites and SonarQube analysis for more than **20** bots, with over **2,300** tests, covering vote registration, expert payments, term search, small-claim payment orders, Gemini triage, PDF parsing, document retrieval and case file downloads.",
       stack: ["pytest", "SonarQube", "GitLab CI"],
+    },
+    {
+      group: "trabalho",
+      name: "Proof-of-delivery filing",
+      kind: "RPA",
+      year: 2026,
+      context: "Internal · TRF1",
+      description:
+        "I built the bot that reads returned proof-of-delivery receipts in tax enforcement cases and classifies each case as served, not served or mixed across defendants, then routes it to the next step. A dry-run mode shows what it would do without touching PJe. Suite with **260** tests.",
+      stack: ["Python", "Selenium", "pytest"],
+    },
+    {
+      group: "trabalho",
+      name: "Service by publication",
+      kind: "RPA",
+      year: 2026,
+      context: "Internal · TRF1",
+      description:
+        "I built the bot that checks the case record for the five-entry sequence that completes service by public notice, and only then notifies the plaintiff. When the sequence breaks, the report says where; when reading fails, the case goes to manual review. Suite with **257** tests.",
+      stack: ["Python", "Selenium", "pytest"],
+    },
+    {
+      group: "trabalho",
+      name: "Social security triage",
+      kind: "RPA",
+      year: 2026,
+      context: "Internal · TRF1",
+      description:
+        "I built the bot that handles initial triage of social security cases at a federal small-claims court: it identifies the main subject, applies the matching tag and files the checklist certificate for staff to sign. Suite with **249** tests.",
+      stack: ["Python", "Selenium", "pytest"],
+    },
+    {
+      group: "trabalho",
+      name: "Expert payment spreadsheet",
+      kind: "RPA",
+      year: 2026,
+      context: "Internal · TRF1",
+      description:
+        "I built the bot that reads expert reports filed in PJe and builds the experts' payment spreadsheet in the format the finance unit uses, tagging each case it reads. Read-only: it never approves a report or moves a case. Suite with **200** tests.",
+      stack: ["Python", "Selenium", "openpyxl", "pytest"],
     },
     {
       group: "trabalho",
