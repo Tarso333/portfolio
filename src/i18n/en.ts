@@ -1,7 +1,9 @@
 import type { Content } from "./types";
 import apiMonitorImg from "../assets/projects/api-monitor.png";
+import aprovaImg from "../assets/projects/aprova.png";
 import hydraImg from "../assets/projects/hydra.png";
 import obraVivaImg from "../assets/projects/obra-viva.png";
+import propostajaImg from "../assets/projects/propostaja.png";
 
 // Conteúdo em inglês, para recrutadores de fora. Mesma estrutura do pt.ts, com contexto
 // extra onde um leitor estrangeiro não conhece o termo (TRF1, PJe, AJG).
@@ -214,6 +216,7 @@ export const en: Content = {
       description:
         "Offline-first prep platform for Brazilian civil-service exams: mock exams in the official format, spaced-repetition flashcards, a PDF syllabus importer and an AI tutor that runs locally. The business rules are covered by **84** tests.",
       stack: ["Electron", "React", "TypeScript", "SQLite", "Drizzle"],
+      image: { src: aprovaImg, alt: "APROVA's content screen with the study menu and each exam subject's progress" },
       href: "https://github.com/Tarso333/ConcursoSedesDF",
       hrefKind: "repo",
     },
@@ -237,6 +240,7 @@ export const en: Content = {
       description:
         "App that lets independent workers put together a PDF quote and send it over WhatsApp while still at the client's home. Works **100%** offline, with local SQLite and amounts stored in cents to avoid rounding errors.",
       stack: ["React Native", "Expo", "TypeScript", "SQLite"],
+      image: { src: propostajaImg, alt: "PropostaJá's quote list with the open total and each quote's status" },
       href: "https://github.com/Tarso333/propostaja",
       hrefKind: "repo",
     },
