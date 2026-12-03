@@ -1,4 +1,7 @@
 import type { Content } from "./types";
+import apiMonitorImg from "../assets/projects/api-monitor.png";
+import hydraImg from "../assets/projects/hydra.png";
+import obraVivaImg from "../assets/projects/obra-viva.png";
 
 // Conteúdo em inglês, para recrutadores de fora. Mesma estrutura do pt.ts, com contexto
 // extra onde um leitor estrangeiro não conhece o termo (TRF1, PJe, AJG).
@@ -200,6 +203,7 @@ export const en: Content = {
       description:
         "Citizen oversight app for the **1,367** federally funded public works in Brasília listed in the government registry: an inspection unlocks only within 300 m of the site, with photo and GPS, and each one is sealed in a SHA-256 hash chain. A self-test with **50** simulated tamperings caught every one. It produces a PDF report with a QR code and a ready-made complaint for the federal ombudsman.",
       stack: ["React Native", "Expo", "TypeScript", "SQLite"],
+      image: { src: obraVivaImg, alt: "Obra Viva screen with the map of federal public works and the list of stalled ones" },
     },
     {
       group: "proprios",
@@ -222,6 +226,7 @@ export const en: Content = {
       description:
         "App for drinking water as a pair: each person has a goal, and every glass logged shows up instantly on the other's phone. Notification reminders, chat with photos, 30-day history and offline mode, installed straight from the browser.",
       stack: ["React", "TypeScript", "Firebase", "Web Push", "PWA"],
+      image: { src: hydraImg, alt: "Hydra screens: daily goal progress, the pair's dashboard and chat with photos" },
     },
     {
       group: "proprios",
@@ -244,6 +249,7 @@ export const en: Content = {
       description:
         "Public-API monitoring dashboard built by a team of **9**. I owned the backend and observability: Express endpoints, a Docker Compose environment and latency metrics in Dynatrace.",
       stack: ["Node.js", "Express", "React", "Docker Compose", "Dynatrace"],
+      image: { src: apiMonitorImg, alt: "API Monitor dashboard with the latency chart and the latest checks" },
       href: "https://api-monitor-alpha.vercel.app",
       hrefKind: "demo",
     },

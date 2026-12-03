@@ -1,6 +1,8 @@
 // Contrato do conteúdo do site. Cada idioma em src/i18n/ preenche este mesmo formato,
 // então um campo esquecido em uma tradução vira erro de tipo no build.
 
+import type { ImageMetadata } from "astro";
+
 export type Lang = "pt" | "en";
 
 export type Section = { id: string; n: string; label: string };
@@ -36,6 +38,8 @@ export type Project = {
   // Projetos internos do TRF1 não têm link público: o card fica sem hover e sem seta.
   href?: string;
   hrefKind?: "repo" | "demo";
+  // Captura de tela em 4:5, de src/assets/projects/. Telas internas do TRF1 ficam de fora.
+  image?: { src: ImageMetadata; alt: string };
 };
 
 export type Content = {

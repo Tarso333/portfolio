@@ -1,4 +1,7 @@
 import type { Content } from "./types";
+import apiMonitorImg from "../assets/projects/api-monitor.png";
+import hydraImg from "../assets/projects/hydra.png";
+import obraVivaImg from "../assets/projects/obra-viva.png";
 
 // Conteúdo em português. Versão de referência: o inglês em en.ts segue esta estrutura.
 
@@ -200,6 +203,7 @@ export const pt: Content = {
       description:
         "App de fiscalização cidadã das **1.367** obras federais do DF cadastradas no Obrasgov: a vistoria só é liberada a até 300 m da obra, com foto e GPS, e cada uma é selada com SHA-256 em cadeia. Num autoteste com **50** adulterações simuladas, o app detectou todas. Gera relatório em PDF com QR Code e o texto para a ouvidoria da CGU.",
       stack: ["React Native", "Expo", "TypeScript", "SQLite"],
+      image: { src: obraVivaImg, alt: "Tela do Obra Viva com o mapa das obras federais e a lista das paralisadas" },
     },
     {
       group: "proprios",
@@ -222,6 +226,7 @@ export const pt: Content = {
       description:
         "App para beber água em dupla: cada pessoa tem sua meta e cada copo registrado aparece na hora no celular da outra. Lembretes por notificação, conversa com fotos, histórico de 30 dias e modo offline, instalado direto pelo navegador.",
       stack: ["React", "TypeScript", "Firebase", "Web Push", "PWA"],
+      image: { src: hydraImg, alt: "Telas do Hydra: progresso da meta do dia, painel da dupla e conversa com fotos" },
     },
     {
       group: "proprios",
@@ -244,6 +249,7 @@ export const pt: Content = {
       description:
         "Dashboard de monitoramento de APIs públicas feito em equipe de **9** pessoas. Fiquei com o back-end e a observabilidade: endpoints em Express, ambiente em Docker Compose e métricas de latência no Dynatrace.",
       stack: ["Node.js", "Express", "React", "Docker Compose", "Dynatrace"],
+      image: { src: apiMonitorImg, alt: "Painel do API Monitor com o gráfico de latência e as últimas checagens" },
       href: "https://api-monitor-alpha.vercel.app",
       hrefKind: "demo",
     },

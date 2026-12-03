@@ -1,4 +1,5 @@
 ---
+import { Picture } from "astro:assets";
 import ArrowUpRight from "./ArrowUpRight.astro";
 import Card from "./Card.astro";
 import CardTitle from "./CardTitle.astro";
@@ -10,6 +11,7 @@ import { getContent } from "../i18n";
 const { projectGroups, projects, ui } = getContent(Astro.currentLocale);
 
 // Projetos próprios primeiro; os do TRF1 depois, com um subtítulo explicando a falta de link.
+// Capturas ficam em cinza e ganham cor no hover do card (em telas de toque, já coloridas).
 // O link final fica alinhado à coluna de conteúdo dos cards: 10rem de metadado + 1.5rem de gap.
 ---
 
@@ -29,6 +31,22 @@ const { projectGroups, projects, ui } = getContent(Astro.currentLocale);
               <Fragment slot="meta">
                 {project.year} · {project.kind}
               </Fragment>
+
+              {project.image && (
+                <Picture
+                  slot="media"
+                  src={project.image.src}
+                  alt={project.image.alt}
+                  formats={["avif", "webp"]}
+                  layout="constrained"
+                  width={160}
+                  height={200}
+                  fit="cover"
+                  position="top"
+                  sizes="(min-width: 1280px) 160px, (min-width: 1024px) 112px, (min-width: 640px) 160px, 112px"
+                  class="h-auto w-28 rounded-sm border border-line grayscale transition-[filter] duration-300 ease-out group-hover/card:grayscale-0 group-focus-within/card:grayscale-0 sm:w-40 lg:w-28 xl:w-40 dark:brightness-[0.88] [@media(hover:none)]:grayscale-0"
+                />
+              )}
 
               <CardTitle
                 href={project.href}
