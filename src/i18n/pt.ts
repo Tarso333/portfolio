@@ -193,6 +193,16 @@ export const pt: Content = {
     },
     {
       group: "proprios",
+      name: "Obra Viva",
+      kind: "Mobile",
+      year: 2026,
+      context: "Desenvolvimento Mobile II, UCB",
+      description:
+        "App de fiscalização cidadã das **1.367** obras federais do DF cadastradas no Obrasgov: a vistoria só é liberada a até 300 m da obra, com foto e GPS, e cada uma é selada com SHA-256 em cadeia. Num autoteste com **50** adulterações simuladas, o app detectou todas. Gera relatório em PDF com QR Code e o texto para a ouvidoria da CGU.",
+      stack: ["React Native", "Expo", "TypeScript", "SQLite"],
+    },
+    {
+      group: "proprios",
       name: "APROVA",
       kind: "Desktop",
       year: 2026,
@@ -202,6 +212,16 @@ export const pt: Content = {
       stack: ["Electron", "React", "TypeScript", "SQLite", "Drizzle"],
       href: "https://github.com/Tarso333/ConcursoSedesDF",
       hrefKind: "repo",
+    },
+    {
+      group: "proprios",
+      name: "Hydra",
+      kind: "Web · PWA",
+      year: 2026,
+      context: "Projeto pessoal",
+      description:
+        "App para beber água em dupla: cada pessoa tem sua meta e cada copo registrado aparece na hora no celular da outra. Lembretes por notificação, conversa com fotos, histórico de 30 dias e modo offline, instalado direto pelo navegador.",
+      stack: ["React", "TypeScript", "Firebase", "Web Push", "PWA"],
     },
     {
       group: "proprios",

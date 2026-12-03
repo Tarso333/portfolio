@@ -193,6 +193,16 @@ export const en: Content = {
     },
     {
       group: "proprios",
+      name: "Obra Viva",
+      kind: "Mobile",
+      year: 2026,
+      context: "Mobile Development II course, UCB",
+      description:
+        "Citizen oversight app for the **1,367** federally funded public works in Brasília listed in the government registry: an inspection unlocks only within 300 m of the site, with photo and GPS, and each one is sealed in a SHA-256 hash chain. A self-test with **50** simulated tamperings caught every one. It produces a PDF report with a QR code and a ready-made complaint for the federal ombudsman.",
+      stack: ["React Native", "Expo", "TypeScript", "SQLite"],
+    },
+    {
+      group: "proprios",
       name: "APROVA",
       kind: "Desktop",
       year: 2026,
@@ -202,6 +212,16 @@ export const en: Content = {
       stack: ["Electron", "React", "TypeScript", "SQLite", "Drizzle"],
       href: "https://github.com/Tarso333/ConcursoSedesDF",
       hrefKind: "repo",
+    },
+    {
+      group: "proprios",
+      name: "Hydra",
+      kind: "Web · PWA",
+      year: 2026,
+      context: "Personal project",
+      description:
+        "App for drinking water as a pair: each person has a goal, and every glass logged shows up instantly on the other's phone. Notification reminders, chat with photos, 30-day history and offline mode, installed straight from the browser.",
+      stack: ["React", "TypeScript", "Firebase", "Web Push", "PWA"],
     },
     {
       group: "proprios",
