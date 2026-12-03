@@ -3,7 +3,6 @@ import apiMonitorImg from "../assets/projects/api-monitor.png";
 import aprovaImg from "../assets/projects/aprova.png";
 import hydraImg from "../assets/projects/hydra.png";
 import obraVivaImg from "../assets/projects/obra-viva.png";
-import propostajaImg from "../assets/projects/propostaja.png";
 
 // Conteúdo em inglês, para recrutadores de fora. Mesma estrutura do pt.ts, com contexto
 // extra onde um leitor estrangeiro não conhece o termo (TRF1, PJe, AJG).
@@ -240,7 +239,6 @@ export const en: Content = {
       description:
         "App that lets independent workers put together a PDF quote and send it over WhatsApp while still at the client's home. Works **100%** offline, with local SQLite and amounts stored in cents to avoid rounding errors.",
       stack: ["React Native", "Expo", "TypeScript", "SQLite"],
-      image: { src: propostajaImg, alt: "PropostaJá's quote list with the open total and each quote's status" },
       href: "https://github.com/Tarso333/propostaja",
       hrefKind: "repo",
     },

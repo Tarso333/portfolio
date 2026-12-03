@@ -3,7 +3,6 @@ import apiMonitorImg from "../assets/projects/api-monitor.png";
 import aprovaImg from "../assets/projects/aprova.png";
 import hydraImg from "../assets/projects/hydra.png";
 import obraVivaImg from "../assets/projects/obra-viva.png";
-import propostajaImg from "../assets/projects/propostaja.png";
 
 // Conteúdo em português. Versão de referência: o inglês em en.ts segue esta estrutura.
 
@@ -240,7 +239,6 @@ export const pt: Content = {
       description:
         "App para autônomos montarem orçamentos em PDF e enviarem pelo WhatsApp ainda na casa do cliente. Funciona **100%** offline, com SQLite local e valores em centavos para evitar erro de arredondamento.",
       stack: ["React Native", "Expo", "TypeScript", "SQLite"],
-      image: { src: propostajaImg, alt: "Lista de propostas do PropostaJá com o total em aberto e o status de cada orçamento" },
       href: "https://github.com/Tarso333/propostaja",
       hrefKind: "repo",
     },
