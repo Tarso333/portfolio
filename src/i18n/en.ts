@@ -78,7 +78,7 @@ export const en: Content = {
       stack: ["Python", "Selenium", "Flask", "Django", "pytest", "SonarQube", "Docker", "GitLab CI", "Gemini"],
     },
     {
-      period: "Mar — Apr 2026",
+      period: "Mar — May 2026",
       role: "IT Intern, Automation",
       company: "TRF1",
       companyUrl: "https://www.trf1.jus.br",
